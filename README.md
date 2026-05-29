@@ -15,3 +15,5 @@ Pytest e GitHub Actions.
 
 ## Mudança de Escopo
 Foi adicionada a função de remover tarefas.
+
+Projeto finalizado com sucesso.
